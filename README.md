@@ -1,9 +1,22 @@
-# VectorDB — Build a Vector Database from Scratch in C++
+# CortexDB — Vector Database & RAG Engine in C++
 
-A fully working **Vector Database** built from scratch in C++ with a web UI.  
-Implements **HNSW**, **KD-Tree**, and **Brute Force** search algorithms side-by-side, plus a **RAG pipeline** powered by a local LLM via Ollama.
+A fully working **Vector Database and Retrieval-Augmented Generation (RAG) Engine** built from scratch in modern C++ with an interactive web interface.
 
-> Built as an educational project to show how production vector databases like Pinecone, Weaviate, and Chroma actually work under the hood.
+CortexDB implements:
+
+* **HNSW (Hierarchical Navigable Small World)**
+* **KD-Tree**
+* **Brute Force Vector Search**
+
+alongside:
+
+* semantic document retrieval,
+* real embedding generation using Ollama,
+* local LLM-powered question answering,
+* REST APIs,
+* and live visualization tools.
+
+The project was built to explore how modern AI retrieval systems and production-grade vector databases such as Pinecone, Weaviate, Chroma, and Milvus work internally.
 
 ---
 
